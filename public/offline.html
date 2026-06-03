@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iXây — Offline</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; background: #0d1b2a; color: #fff;
+           display: flex; align-items: center; justify-content: center;
+           height: 100vh; margin: 0; text-align: center; padding: 24px; }
+    .box { max-width: 360px; }
+    .icon { font-size: 64px; margin-bottom: 16px; }
+    h1 { font-size: 24px; margin-bottom: 8px; color: #f59e0b; }
+    p { color: #94b4cc; line-height: 1.6; margin-bottom: 24px; }
+    button { background: #f59e0b; color: #0d1b2a; border: none; padding: 14px 32px;
+             border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="icon">📡</div>
+    <h1>Không có kết nối</h1>
+    <p>iXây cần internet để phân tích bản vẽ bằng AI.<br>
+       Vui lòng kiểm tra kết nối và thử lại.</p>
+    <button onclick="location.reload()">🔄 Thử lại</button>
+  </div>
+</body>
+</html>

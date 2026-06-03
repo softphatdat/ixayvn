@@ -1,0 +1,8 @@
+{
+  "appId": "vn.ixay.dutoan",
+  "appName": "iXây - Dự toán xây dựng",
+  "webDir": "out",
+  "server": {
+    "androidScheme": "https"
+  }
+}
